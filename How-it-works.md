@@ -36,6 +36,8 @@ At this stage, we add some new columns to the finished data frame (`settings.udi
 
 `settings.composite_finished_metrics` - custom metrics for testing models on finished matches
 
+After this stage, we got two data frames `upcoming.csv` and `finished.csv`.
+
 **Additional commands are made for convenience:**
 
 `make aggregate-database`
@@ -51,3 +53,5 @@ Performs stages 1, 2, 3, 4
 The first launch of this command will take about an hour, subsequent times less.
 
 We advise you to run it periodically to update the data.
+
+Finaly we can filter upcoming matches with command `make find-games`.
