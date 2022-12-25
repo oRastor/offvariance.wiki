@@ -1,5 +1,3 @@
-# Install instructions
-
 Create account on DO https://m.do.co/c/393ff2178842
 
 Create new droplet based on ubuntu on DO
