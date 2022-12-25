@@ -14,7 +14,7 @@ where seasonId is the season identifier
 
 We perform this operation with the `make download` command. It checks for the `season-fixtures-{seasonId}.csv` file. If it is missing, the command makes a request to the API and saves a data frame with fixtures and events. If the `season-fixtures-{seasonId}.csv` file is present we check if there were changes in the matches (calculate the maximum update_time value), if there were changes - update the files, if not, move on to the next season.
 
-**Stage 2.** [Aggragation](Aggragation) (`make aggregate-seasons')
+**Stage 2.** [Aggragation](Aggragation) (`make aggregate-seasons`)
 
 **Stage 3.** Update the main data frame (`make update-core`)
 
