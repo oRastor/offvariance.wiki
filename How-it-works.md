@@ -28,6 +28,13 @@ In this way, you can test models on a data frame with completed matches, and mon
 
 As you can see, after completing these steps, we get the final data frame with the help of which you can already create your own models and use them for future matches.
 
+At this stage, we add some new columns to the finished data frame (`settings.udi_metrics`, `settings.composite_metrics`, `settings.composite_finished_metrics`) and to the unfinished data frame (`settings.udi_metrics`, `settings.composite_metrics`).
+
+`settings.udi_metrics` - custom UDI metrics, it useful to analyze
+
+`settings.composite_metrics` - custom metrics for testing and using in your models
+
+`settings.composite_finished_metrics` - custom metrics for testing models on finished matches
 
 **Additional commands are made for convenience:**
 
