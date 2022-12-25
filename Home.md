@@ -1,1 +1,1 @@
-Welcome to the offvariance wiki!
+[How it works](How-it-works)
